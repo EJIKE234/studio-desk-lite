@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free, local-first toolkit for independent social media managers.">
+<title>Studio Desk Lite — Your creative workspace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar"><div class="logo"><span class="mark">s.</span><div>studio desk<span class="lite">LITE / OPEN SOURCE</span></div></div><div class="nav-label">WORKSPACE</div><nav id="nav" aria-label="Main navigation"><button data-page="overview">◫ <span>Overview</span></button><button data-page="planner">▦ <span>Content planner</span></button><button data-page="approvals">✓ <span>Approval queue</span></button><button data-page="analytics">↗ <span>Analytics</span></button><button data-page="brands">◇ <span>Brands</span></button><button data-page="settings">⚙ <span>Settings & backups</span></button></nav><div class="aside-foot"><span class="dot"></span> Local workspace <small>Private by default • v0.1.0</small></div></aside>
+<main><header><div class="breadcrumb">WORKSPACE <span>/</span> <span id="crumb">OVERVIEW</span></div><div class="header-actions"><label class="sr-only" for="brand-filter">Filter by brand</label><select id="brand-filter"></select><button class="primary" data-action="new-post">＋ New content</button></div></header><div id="view" aria-live="polite"></div><footer>Studio Desk Lite <span>·</span> An independent, open-source creative toolkit.</footer></main>
+</div>
+<dialog id="editor"><form id="edit-form"><div class="dialog-head"><div><p class="eyebrow">STUDIO DESK LITE</p><h2 id="dialog-title"></h2></div><button type="button" class="icon-btn" data-action="close" aria-label="Close editor">×</button></div><div id="fields"></div><p class="form-error" role="alert" id="form-error"></p><div class="dialog-actions"><button type="button" class="secondary" data-action="close">Cancel</button><button type="submit" class="primary">Save changes</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body></html>
